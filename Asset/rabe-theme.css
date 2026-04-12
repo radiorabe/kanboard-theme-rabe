@@ -11,7 +11,7 @@
 body {
     color: #868ba1;
     background-color: #e9ecef;
-    font-family: "Roboto", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 .sidebar-container {
@@ -26,7 +26,7 @@ header {
     margin: 0 !important;
     border: 0 !important;
     background-color : #00c9bf !important;
-    font-family: 'Fjalla One', Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: 'Fjalla One', Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 .action-menu {
